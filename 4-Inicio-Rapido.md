@@ -37,10 +37,10 @@ Detalhes do Menu de Ação
 > * Itens Finalizados QTD - Apresenta a quantidade por produtos finalizados no dia
 > * Itens Finalizados Valor - Apresenta o valor por produtos finalizados no dia
 > * Itens em Aberto - Apresenta os produtos que estão em carteira e não foram finalizados
-> * Ranking Rep QTD - Apresenta o Raking Diario de Vendedores por quantidade de produtos
-> * Ranking Rep Valor - Apresenta o Raking Diario de Vendedores por Valor de produtos
+> * Ranking Rep QTD - Apresenta o Ranking Diario de Vendedores por quantidade de produtos
+> * Ranking Rep Valor - Apresenta o Ranking Diario de Vendedores por Valor de produtos
 > * Gera CSV - Gera um CSV dos pedidos
-> * Usuários - Possibilita a inclusão ou inativação de usuário
+> * Usuários - Possibilita a inclusão ou inativação de usuário, além de associar um usuário a um vendedor
 * Integração (_Função disponível aos perfis Admin e aos que estão integrados ao ERP_)
 > * Integra Produto - Integra os produtos do ERP
 > * Integra Cond. Pagto - Integra as condições de pagamento do ERP
